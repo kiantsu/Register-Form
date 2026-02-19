@@ -6,6 +6,7 @@
     <title>Register</title>
 </head>
 <body>
+    <form action="">
     <h1>College Enrollment Form</h1>
     <table>
         <tr>
@@ -51,9 +52,9 @@
                 <option value="">Select Course</option>
                 <option value="ACT">ACT (Associate in Computer Technology)</option>
                 <option value="BSOA">BSOA (Bachelor of Science in Office Administration)</option>
-                <option value="HM">HM (Hospitality Management)</option></select>
+                <option value="HM">HM (Hospitality Management)</option>
                 <option value="Entrep">ENTREP (Entrepreneurship)</option>
-                <option value="CT">CT (Computer Technology)</option>
+                <option value="CT">CT (Computer Technology)</option></select>
         </tr>
         <tr>
             <td><label for="Citizenship">Citizenship:</label></td>
@@ -97,9 +98,15 @@
                 <td><input type="number" name="ContactNo" id="ContactNo"></td>
             </tr>
             <tr>
-                <td><label for="Credentials Submitted">Credentials Submitted:</label></td>
-                <td><input type="checkbox" name="" id="">Form-138(High School Card) <br><input type="checkbox" name="" id="">Form-137 <br> <input type="checkbox" name="" id="">Birth Certificate <br> <input type="checkbox" name="" id="">Good Moral Certificate <br> <input type="checkbox" name="" id="">Certificate of Transfer Credentials <br> <input type="checkbox" name="" id="">Transcript of Records <br> <input type="checkbox" name="" id="">Summer Permit/Permit to Cross Enroll <br> <input type="checkbox" name="" id="">Picture <br> <input type="checkbox" name="" id="">PSA/NSO <br><button>Submit</button> <input type="reset" value="Clear"></td>
+                <td style="text-align:justify"><label for="Credentials Submitted">Credentials Submitted:</label></td>
+                <td><input type="checkbox" name="" id="">Form-138(High School Card)</td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><input type="checkbox" name="" id="">Form-137 <br> <input type="checkbox" name="" id="">Birth Certificate <br> <input type="checkbox" name="" id="">Good Moral Certificate <br> <input type="checkbox" name="" id="">Certificate of Transfer Credentials <br> <input type="checkbox" name="" id="">Transcript of Records <br> <input type="checkbox" name="" id="">Summer Permit/Permit to Cross Enroll <br> <input type="checkbox" name="" id="">Picture <br> <input type="checkbox" name="" id="">PSA/NSO <br><br><button>Submit</button>
+                    <input type="reset" value="Clear"></td>
             </tr>
     </table>
+</form>
 </body>
 </html>
